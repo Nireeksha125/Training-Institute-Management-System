@@ -118,7 +118,3 @@ in the local development environment.
 This report documents manual testing and build verification.
 It does not represent exhaustive automated testing or
 production deployment testing.
-
-## Developer
-
-Nireeksha B V
