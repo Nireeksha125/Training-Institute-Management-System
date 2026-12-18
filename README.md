@@ -255,7 +255,3 @@ The application has been manually tested for:
 
 Completed MERN stack MVP, configured for local
 development and live demonstration using MongoDB Atlas.
-
-## Developer
-
-Nireeksha B V
